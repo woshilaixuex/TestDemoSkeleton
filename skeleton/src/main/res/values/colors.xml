@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="demo_folder">#1976D2</color>
+    <color name="demo_fragment_text">#2E7D32</color>
+    <color name="demo_fragment_bg">#E8F5E9</color>
+    <color name="demo_activity_text">#E64A19</color>
+    <color name="demo_activity_bg">#FBE9E7</color>
+    <color name="demo_transparent">#00000000</color>
+</resources>
