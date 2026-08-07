@@ -50,10 +50,12 @@ class TreeAdapter(
         private val tvDesc: TextView = view.findViewById(R.id.tv_description)
 
         fun bind(node: TreeNode) {
-            spacer.layoutParams = spacer.layoutParams.apply {
-                width = (node.depth * 16 * density).toInt()
+            // 文件不做深度缩进
+            if (node.pageNode.type == PageType.FOLDER){
+                spacer.layoutParams = spacer.layoutParams.apply {
+                    width = (node.depth * 16 * density).toInt()
+                }
             }
-
             tvDesc.text = node.pageNode.description
             tvDesc.visibility =
                 if (node.pageNode.description.isEmpty()) View.GONE else View.VISIBLE
@@ -76,7 +78,7 @@ class TreeAdapter(
         private fun bindFile(node: TreeNode) {
             tvArrow.text = ""
             val isActivity = node.pageNode.hostType == HostType.ACTIVITY
-            tvIcon.text = if (isActivity) "⚡" else "📄"
+            tvIcon.text = if (isActivity) "A" else "F"
             tvTitle.text = node.pageNode.title
             tvTitle.setTextColor(
                 color(if (isActivity) R.color.demo_activity_text else R.color.demo_fragment_text)

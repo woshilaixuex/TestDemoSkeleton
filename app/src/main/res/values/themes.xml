@@ -7,4 +7,13 @@
 
     <style name="Theme.TestDemo2" parent="Base.Theme.TestDemo2">
     </style>
+
+    <!-- 透明/Dialog 风格：不铺满全屏，底下的 Activity 保持部分可见（不会走 onStop）。 -->
+    <style name="Theme.TestDemo2.Translucent" parent="Theme.TestDemo2">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
 </resources>

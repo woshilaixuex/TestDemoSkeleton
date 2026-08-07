@@ -4,6 +4,12 @@ import com.elyric.skeleton.annotation.DemoPage
 import com.elyric.skeleton.page.PageType
 
 /** 组织节点（文件夹），无 UI，仅用于在文件树中分组。 */
+@DemoPage(path = "/base/", title = "Base", description = "基础示例", type = PageType.FOLDER)
+class BaseFolder
+@DemoPage(path = "/base/core/", title = "Core", description = "核心组件(四大核心组件)", type = PageType.FOLDER)
+class CoreFolder
+@DemoPage(path = "/base/core/activity/", title = "Activity", description = "Activity", type = PageType.FOLDER)
+class ActivityFolder
 
 @DemoPage(path = "/app/", title = "App", description = "应用示例", type = PageType.FOLDER)
 class AppFolder

@@ -22,6 +22,16 @@
         <activity
             android:name=".demo.ui.ConstraintLayoutActivity"
             android:exported="false" />
+        <activity
+            android:name=".demo.base.core.activity.ActivityA"
+            android:exported="false" />
+        <activity
+            android:name=".demo.base.core.activity.ActivityBOpaque"
+            android:exported="false" />
+        <activity
+            android:name=".demo.base.core.activity.ActivityBTranslucent"
+            android:exported="false"
+            android:theme="@style/Theme.TestDemo2.Translucent" />
     </application>
 
 </manifest>
